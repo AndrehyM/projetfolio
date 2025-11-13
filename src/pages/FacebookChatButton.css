@@ -1,0 +1,20 @@
+.chat-button {
+    position: fixed !important;
+    bottom: 20px !important;
+    left: 20px;
+    background-color: #198754; /* Bootstrap success color */
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+    transition: transform 0.2s ease;
+  }
+  
+  .chat-button:hover {
+    transform: scale(1.05);
+  }
+  

@@ -1,0 +1,11 @@
+.vanta-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    opacity: 0.3; /* fond plus léger */
+    pointer-events: none; /* évite les blocages de clics */
+  }
+  

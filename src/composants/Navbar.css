@@ -1,0 +1,21 @@
+.navbar{
+    
+    padding: 20px 60px !important;
+    border-radius: 5px !important;
+    
+}
+
+.nav-link.active{
+    
+    color: rgb(25, 135, 84) !important;
+    border-left: 2px solid rgb(25, 135, 84) !important;
+    
+    
+}
+.nav-link:hover{
+    
+    color: rgb(25, 135, 84) !important;
+   transition:  all in 0.5s ease-in-out !important;
+    
+    
+}

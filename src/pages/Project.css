@@ -1,0 +1,15 @@
+.project-card {
+    background-color: #0d0d0d !important;
+    border: 1px solid #fff !important;
+    transition: transform 0.3s ease !important;
+  }
+  
+  .project-card:hover {
+    transform: translateY(-5px) !important;
+  }
+  
+  .project-image img {
+    max-height: 200px !important;
+    object-fit: cover !important;
+  }
+  
